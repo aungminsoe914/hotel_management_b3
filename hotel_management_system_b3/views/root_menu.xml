@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!--    Main Menu-->
+    <menuitem id="hotel_management_menu_root"
+              name="Hotel Management B3"/>
+
+    <menuitem id="hotel_config_menu"
+              name="Configuration"
+              parent="hotel_management_menu_root"/> 
+              <!--  parent is root id -->
+   
+</odoo>

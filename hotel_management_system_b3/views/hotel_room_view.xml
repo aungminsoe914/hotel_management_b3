@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <!--Hotel Room Form View-->
+    <record id="hotel_room_view_form" model="ir.ui.view">
+        <field name="name">hotel.room.view.form</field>
+        <field name="model">hotel.room</field>
+        <field name="arch" type="xml">
+            <form string="Room">
+                <sheet>
+                        <group>
+                                    <group>
+                                        <field name="name"/>
+                                    </group>
+                                    <group>
+                                        <field name="icon" widget="image" class="oe_avatar"
+                                                string=""/>
+                                    </group>
+                                    
+                        </group>
+
+                        <notebook>
+                            <page name="information_hotel_room"
+                                  string="Information">
+                                <group>
+                                    <group>
+                                        <field name="name" string="Name"/>
+                                       
+                                    </group>
+                                </group>
+                            </page>
+                            <page name ="amenities" string="Amenities">
+                                
+
+                            </page>
+                        </notebook>
+                </sheet>
+
+                 <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="message_ids"/>
+                </div>
+               
+            </form>
+        </field>
+    </record>
+
+
+    <!--Hotel Room Tree View-->
+    <record id="hotel_room_view_tree" model="ir.ui.view">
+        <field name="name">hotel.room.view.tree</field>
+        <field name="model">hotel.room</field>
+        <field name="arch" type="xml">
+            <tree>
+            
+                <field name="name"/>
+                
+            </tree>
+        </field>
+    </record>
+    <!--    Room Menu Action-->
+    <record id="hotel_room_action" model="ir.actions.act_window">
+        <field name="name">Room</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">hotel.room</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+    <!--Room Menu-->
+    <menuitem id="hotel_room_menu"
+              name="Room"
+              action="hotel_room_action"
+              parent="hotel_config_menu"/>
+</odoo>

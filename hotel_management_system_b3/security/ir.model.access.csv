@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_hotel_floor,access.hotel.floor.user,model_hotel_floor,,1,1,1,1
+access_hotel_amenity,access.hotel.amenity.user,model_hotel_amenity,,1,1,1,1
+
+access_hotel_room,access.hotel.room.user,model_hotel_room,,1,1,1,1
